@@ -1,0 +1,7 @@
+{
+  "appId": "com.mafiawar.game",
+  "appName": "Mafia War",
+  "webDir": "www",
+  "backgroundColor": "#1a0f33",
+  "android": { "allowMixedContent": false }
+}
